@@ -17,3 +17,5 @@
 - source venv/bin/activate: it activates this env
   - once its activated then pip install command will install any package only locally to this specific virtual env, no matter in which folder is the pip exexuted
   - once you kill terminal session and re-initialize it you nee to run again this activation command, otherwise pip will install pkgs globally again
+- pip freeze > requirements.txt: creates a requirements file from current env
+- pip install -r requirements.txt: install all pkgs contained in requirements
