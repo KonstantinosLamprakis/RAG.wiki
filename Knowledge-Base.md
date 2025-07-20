@@ -22,3 +22,7 @@
   - once you kill terminal session and re-initialize it you nee to run again this activation command, otherwise pip will install pkgs globally again
 - pip freeze > requirements.txt: creates a requirements file from current env
 - pip install -r requirements.txt: install all pkgs contained in requirements
+
+# Vectors
+- In traditional dbs if you want to store media e.g. audio you need to convert it to base64 which is very long and difficult to search for.
+- In contrast, storing this in a vector, it basically generates/stores some numbers based on specific attributes and based on similarity can compare different files to each others.
