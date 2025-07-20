@@ -25,7 +25,7 @@
 
 # Vectors
 - In traditional dbs if you want to store media e.g. audio you need to convert it to base64 which is very long and difficult to search for.
-- In contrast, storing this in a vector, it basically generates/stores some numbers based on specific attributes and based on similarity can compare different files to each others. These numbers are called vectors and stored in a vector db.
+- In contrast, storing this in a vector, it basically generates/stores some numbers based on specific attributes and based on similarity can compare different files to each others. These numbers are called vectors and stored in a vector db. The vector db has specifically embeddings, meaning vectors with a meaning/context.
 
 # Embeddings
 - they are dense vector representation of data that have a semantic meaning
